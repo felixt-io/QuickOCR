@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+build/
+*.app/
+*.icns
+*.iconset/
+icon-source.*
+.claude/
